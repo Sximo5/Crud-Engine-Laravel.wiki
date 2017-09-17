@@ -6,18 +6,26 @@ to formating rows value from database and displaying in table grid columns can b
 * option
 * function
 
+***
+
 ### Link
 ```
 $CrudEngine->table('empoyees)
            ->format(['email'=>'link|mailto'])
            ->render();
 ```
+
+***
+
 ### Image
 ```
 $CrudEngine->table('empoyees)
            ->format(['photos'=>'upload|path.to.upload'])
            ->render();
 ```
+
+***
+
 ### Lookup
 ```
 $CrudEngine->table('empoyees)
