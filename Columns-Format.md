@@ -31,4 +31,22 @@ $CrudEngine->table('empoyees)
 $CrudEngine->table('empoyees)
            ->format(['reportsTo'=>'lookup|employees:employeeNumber:firstName-lastName'])
            ->render();
-						])
+```
+
+***
+
+### Option
+```
+$CrudEngine->table('empoyees)
+           ->format(['reportsTo'=>'lookup|employees:employeeNumber:firstName-lastName'])
+           ->render();
+```
+
+***
+
+### Function
+```
+$CrudEngine->table('empoyees)
+           ->format(['reportsTo'=>'lookup|employees:employeeNumber:firstName-lastName'])
+           ->render();
+```
