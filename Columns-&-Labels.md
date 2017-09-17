@@ -9,14 +9,14 @@ $CrudEngine->table('employees')
 Above line code will automatic displaying all columns as in database table
 
 ### Displaying selected columns
-to display only spesific columns  , its can be done by add additional line code as bellow
+to display only spesific columns  , its can be done by add additional `display()` method as line code as bellow
 ```
 $CrudEngine->table('employees')
            ->display('firstName,lastName,email,officeCode')
            ->render();
 ```
 ### Remove columns
-to remove spesific columns  , its can be done by add additional line code as bellow
+to remove spesific columns  , its can be done by add additional `unset()` line code as bellow
 ```
 $CrudEngine->table('employees')
            ->unset('officeCode,photos')
