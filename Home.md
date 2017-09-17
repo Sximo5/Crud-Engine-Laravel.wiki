@@ -9,6 +9,6 @@ Here’s how to quickly get started with the CrudEngine Usage.
 
 ### Quick Usage
 * [Basic Methods](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
-* [Methods & Labels](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
+* [Columns & Labels](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
 * [Columns Formatter](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
 * [Form Input Fields](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
