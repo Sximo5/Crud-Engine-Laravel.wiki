@@ -12,3 +12,17 @@ Here’s how to quickly get started with the CrudEngine Usage.
 * [Columns & Labels](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
 * [Columns Formatter](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
 * [Form Input Fields](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [Form Validation](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [Form Layouts](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+
+### Advance Usage
+* [Join & Relation](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
+* [Columns Hightlights](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
+* [Callback Data](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
+* [Before Save](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [AfterSave](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+
+### Template
+* [Ajax Default](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
+* [DataTable](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
+* [Custom Template](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
