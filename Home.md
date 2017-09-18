@@ -8,12 +8,12 @@ Here’s how to quickly get started with the CrudEngine Usage.
 * Setting & Configuration
 
 ### Quick Usage
-* [Basic Methods](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
-* [Columns & Labels](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
-* [Columns Formatter](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
-* [Form Input Fields](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [Basic Methods](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.1-Basic-Usage)
+* [Columns & Labels](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.2-Columns-&-Labels)
+* [Columns Formatter](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.3-Columns-Format)
+* [Form Input Fields](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.4-Forms-Input-Fields)
 * [Form Validation](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
-* [Form Layouts](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [Form Layouts](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.6-Form-Layouts)
 
 ### Advance Usage
 * [Join & Relation](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
