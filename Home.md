@@ -20,7 +20,7 @@ Here’s how to quickly get started with the CrudEngine Usage.
 * [Columns Hightlights](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
 * [Callback Data](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
 * [Before Save](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
-* [AfterSave](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
+* [After Save](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
 
 ### Template
 * [Ajax Default](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
