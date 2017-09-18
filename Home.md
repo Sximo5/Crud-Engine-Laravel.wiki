@@ -3,9 +3,8 @@
 Here’s how to quickly get started with the CrudEngine Usage.
 
 ### Content
-* Server Requirment
-* Integration with Laravel 5 Framework
-* Setting & Configuration
+* [Integration with Laravel 5 Framework](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/1.2-Instalation)
+* [Setting & Configuration](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/1.3-Setting-Up-Configuration)
 
 ### Quick Usage
 * [Basic Methods](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/2.1-Basic-Usage)
