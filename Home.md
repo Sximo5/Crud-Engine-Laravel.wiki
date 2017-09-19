@@ -25,3 +25,6 @@ Here’s how to quickly get started with the CrudEngine Usage.
 * [Ajax Default](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
 * [DataTable](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
 * [Custom Template](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
+
+### Custom CRUD
+* [Create CRUD with full control]( ) 
