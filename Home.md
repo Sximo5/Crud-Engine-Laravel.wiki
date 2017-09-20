@@ -22,9 +22,9 @@ Here’s how to quickly get started with the CrudEngine Usage.
 * [After Save](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Forms-Input-Fields)
 
 ### Template
-* [Ajax Default](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
-* [DataTable](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
-* [Custom Template](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
+* [Custom Template](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Basic-Usage)
+* [ Return Json ](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-&-Labels)
+* [ Return Array ](https://github.com/Sximo5/Crud-Engine-Laravel/wiki/Columns-Format)
 
 ### Custom CRUD
 * [Create CRUD with full control]( ) 
